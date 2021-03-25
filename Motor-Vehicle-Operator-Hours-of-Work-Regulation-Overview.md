@@ -45,11 +45,18 @@ For details of the regulations or related Legislation:
    
 This library is currently being hosted by ESDC : [Click here to access the API](https://openfiscacanada-dts-csps-main.dev.dts-stn.com) 
 
-# Related projects
-* [MVOHWR - Policy Difference Engine](https://github.com/DTS-STN/policy-dev-eng-dts-csps) 
-   
-# What is Open Fisca?
+## What is OpenFisca?
 
+OpenFisca is an open source platform to write rules as code.  OpenFisca enables policy maker's to describe a specific piece of legislation and provides a rest API interface to represent the rules described in the legislation.  This allows users to simulate situations as input (i.e Motor Vehicle Operator work schedules), ask for a calculation as output (i.e. Total OT hours) to get your results.
+
+For more information check out the [Official Open Fisca Site](https://fr.openfisca.org/).
+
+# Related projects
+
+* Policy Difference Engine - The policy different engine leverages this project to provide a user friendly interface for Legislator's and Policy maker's to enter work schedules and simulate changes to the existing legislation to determine the impact of the change on the specific client.   
+GitHub Repos: [MVOHWR - Policy Difference Engine](https://github.com/DTS-STN/policy-dev-eng-dts-csps) 
+To access the Policy difference Engine [click here](https://policy-diff-main.dev.dts-stn.com/)
+   
 # Testing
  - Unit testing
  - Postman
