@@ -54,17 +54,28 @@ For more information check out the [Official Open Fisca Site](https://fr.openfis
 # Related projects
 
 * Policy Difference Engine - The policy different engine leverages this project to provide a user friendly interface for Legislator's and Policy maker's to enter work schedules and simulate changes to the existing legislation to determine the impact of the change on the specific client.   
-GitHub Repos: [MVOHWR - Policy Difference Engine](https://github.com/DTS-STN/policy-dev-eng-dts-csps) 
-To access the Policy difference Engine [click here](https://policy-diff-main.dev.dts-stn.com/)
+
+- GitHub Repos: [MVOHWR - Policy Difference Engine](https://github.com/DTS-STN/policy-dev-eng-dts-csps) 
+- To access the Policy difference Engine [click here](https://policy-diff-main.dev.dts-stn.com/)
    
 # Testing
- - Unit testing
- - Postman
+ - Unit testing - THE MVOHWR code base includes unit testing for all of the variables within the library.  See the project make file for details on running the test suite.
+ - Postman Tests - Included in the code base is a suite of integration tests developed in Postman that can be used as a reference for how to interact with the MVOHWR Rules implementation.
+
+For more details on Postman, [visit their official site](https://www.postman.com/)   
 
 # Things you should know to use the library
+1. The MVOHWR can be used to calculate OT for employees associated with a federally regulated enterprise engaged in the transport of goods, passengers and/or mail by motor vehicle.  
+2. Any hours worked on a designated Holiday are not regulated by the MVOHWR and therefore will not be included in the output of any calculation using the MVOHWR API.  
+3. In the event that there is a tie for the number of hours worked for a given time period, The standard hours worked for that period will be determined in the follow Hierarchy; Canada Labour code > City Motor vehicle Operator > Highway Motor Vehicle Operator
 
 # How to use the Library 
- - R C
+The following are sample requests and do not represent the full capabilities of the MVOHWR API.  All variables with the library are documented to provide information on their usage.  Explore the MVOHWR variable library [here](https://openfiscacanada-dts-csps-main.dev.dts-stn.com/spec)
+
+ - Driver classification
+
+
+
  - Calculate OT - Non averaging 
     - Non mixed employment
     - mixed employment
