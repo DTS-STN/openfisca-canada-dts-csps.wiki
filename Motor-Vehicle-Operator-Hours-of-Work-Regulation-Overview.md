@@ -2,8 +2,14 @@
 
 The goal of this project was to bring together a multiple disciplinary team for a 3 week engagement to develop a Legislation as Code solution for the Motor Vehicle Hours of work regulations (MVOHWR) and to build a Policy Difference Engine that could be used to run comparisons of current regulations against proposed changes to provide concrete examples of the impact of the policy change.
 
-The MVOHWR defines specific regulations for compensation required for extra work for any employee who's employer is federally regulated and engaged in the transport of goods, passengers and/or mail by motor vehicle.    
+The MVOHWR defines specific regulations for compensation required for extra work for any employee who's employer is federally regulated and engaged in the transport of goods, passengers and/or mail by motor vehicle.  
 
+## What this project is not
+This application follows a modular approach to system design and as such this library is not an end user centric system.  This library is a component of an application that provides a JSON based Rest API of the MVOHWR that can be leveraged by various systems to provide consistent results related to the calculation of Overtime for any employer's regulated by MVOHWR.  
+
+This library provides a specific implementation of the rules as they relate to the MVOHWR.  This system does not persist any information.
+
+## Rules as Code
 For more information of Rules as Code, check out the following links:
 * [Rules as Code- Part 1](https://www.youtube.com/watch?v=uaFcM-jQxaM) - Offered by Canada School of Public Service
 * [Rules as Code- Part 2](https://www.youtube.com/watch?v=6qS31pHvwKE) - Offered by Canada School of Public Service
@@ -35,14 +41,14 @@ For details of the regulations or related Legislation:
 * [Commercial Vehicle Drivers Hours of Service Regulations](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2005-313/)
 
 # Technical Details
+   The MVOHWR rules have been implementation using Python and the Open Fisca Framework, developed by the Government of France.
+   
+This library is currently being hosted by ESDC : [Click here to access the API](https://openfiscacanada-dts-csps-main.dev.dts-stn.com) 
 
-   - hosting details
+# Related projects
+* [MVOHWR - Policy Difference Engine](https://github.com/DTS-STN/policy-dev-eng-dts-csps) 
+   
 # What is Open Fisca?
-
-# Motor Vehicle Operator Hours of Work regulation
-   [Motor Vehicle Operators Hours of Work Regulations](https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._990/index.html) 
-
-
 
 # Testing
  - Unit testing
