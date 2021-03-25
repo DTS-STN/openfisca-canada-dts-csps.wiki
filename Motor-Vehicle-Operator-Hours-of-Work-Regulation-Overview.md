@@ -2,7 +2,12 @@
 
 The goal of this project was to bring together a multiple disciplinary team for a 3 week engagement to develop a Legislation as Code solution for the Motor Vehicle Hours of work regulations (MVOHWR) and to build a Policy Difference Engine that could be used to run comparisons of current regulations against proposed changes to provide concrete examples of the impact of the policy change.
 
-For more information of Rules as Code, check out the [Emerging Technology Guide: Rules as Code](https://www.digital.nsw.gov.au/digital-transformation/policy-lab/rules-code)
+The MVOHWR defines specific regulations for compensation required for extra work for any employee who's employer is federally regulated and engaged in the transport of goods, passengers and/or mail by motor vehicle.    
+
+For more information of Rules as Code, check out the following links:
+* [Rules as Code- Part 1](https://www.youtube.com/watch?v=uaFcM-jQxaM) - Offered by Canada School of Public Service
+* [Rules as Code- Part 2](https://www.youtube.com/watch?v=6qS31pHvwKE) - Offered by Canada School of Public Service
+* [Emerging Technology Guide: Rules as Code](https://www.digital.nsw.gov.au/digital-transformation/policy-lab/rules-code) - Offered by New South Wales Government
 
 ## Approach followed- Better rules
 
@@ -18,17 +23,26 @@ This engagement included participants from:
 *	Department of Justice - Legal experts
 *	Canada School of Public Service - Facilitation and Process documentation
 *	ESDC - Digital and Client Data Team
-                      * Legislation as Code - Development Team 
-                      * Code for Canada - Team Babel (Product Manager, Designer and Developer) 
+*       ESDC - DTS Development Team - Legislation as Code developers
+*       ESDC - Code for Canada (Team Babel) - (Product Manager, Designer and Developer) 
  
-# Technical Details
-   - hosting details
+# Motor Vehicle Operator Hours of Work regulation (MVOHWR)
+   The MVOHWR is enabled under part III of the Canada Labour Code and defines specific regulations respecting hours of work standards for employees engaged in the transport of goods, passengers and/or mail by motor vehicle for any federally regulated employers.
 
+For details of the regulations or related Legislation:
+* [Motor Vehicle Operators Hours of Work Regulations](https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._990/index.html) 
+* [Canada Labour Code - Part III](https://laws-lois.justice.gc.ca/eng/acts/L-2/page-36.html#docCont)
+* [Commercial Vehicle Drivers Hours of Service Regulations](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2005-313/)
+
+# Technical Details
+
+   - hosting details
+# What is Open Fisca?
 
 # Motor Vehicle Operator Hours of Work regulation
    [Motor Vehicle Operators Hours of Work Regulations](https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._990/index.html) 
 
-# What is Open Fisca?
+
 
 # Testing
  - Unit testing
