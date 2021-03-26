@@ -12,6 +12,23 @@ The Employer's or Employee's wanting to know whether or not these regulations ap
 
 ### example
 
+`
+{
+    "persons":  --> This the root of the OpenFisca JSON structure and is mandatory for all OpenFisca requests
+    {
+        "Person":  ---> This Tag can be named anything but represents an individual --  There can be many individuals in one request.
+        {
+            -- Input data for determining if the employee is covered by the MVOHWR
+            "does_transport_goods_or_passangers_by_motor_vehicle": {"2020-09-25": false},
+            "does_transport_mail_in_canada": {"2020-09-25": false},
+            "falls_under_part_three_of_clc": {"2020-09-25": true},
+            "is_there_an_employment_relationship": {"2020-09-25": true},
+            -- This variable indicates if the employee is covered by the MVOHWR
+            "is_covered_by_mvohwr": {"2020-09-25": null}
+        }
+    }
+}
+`
 ## Driver classification 
 ### Summary
 The Driver classification is a pre-step to determining the work hours for an employee.  If there are doubts about which category of work the Work hours should be classified the driver classification can help to clarify based on the rules defined in the MVOHWR.
@@ -60,7 +77,8 @@ Possible work schedule variables are
 
 **Important Note:** Weekly hours do **not** include hours worked on a designated holiday however it is important to identify that there was a holiday in the period by setting the "weekly_work_schedule__total_holiday_days_in_period" variable.   
 
-<b>Part 1</b> - Calculate daily OT
+<b>Part 1</b> - Calculate daily OT - Code indentation is preserved in edit mode for this page.
+
 `
 {
     “persons”: --> This the root of the OpenFisca JSON structure and is mandatory for all OpenFisca requests
@@ -100,7 +118,9 @@ Possible work schedule variables are
     }
 }
 `
-<b>Part 2</b> - Calculate weekly OT 
+
+<b>Part 2</b> - Calculate weekly OT - Code indentation is preserved in edit mode for this page.
+
 `
 {
     “persons”:  --> This the root of the OpenFisca JSON structure and is mandatory for all OpenFisca requests
@@ -120,11 +140,10 @@ Possible work schedule variables are
 This example represents a mixed employment schedule with an averaging scheme over 1 month.  This is a 2 step process to calculate the overtime owed for the period.  Step 1 is to calculate the Overtime for all weeks, only weeks where the majority of the hours worked were Other or Bus are impacted by the averaging scheme, the number of weeks and total of all the other and bus weekly are required for step 2 of the averaging calculation.  All weeks remaining weeks for CMVO and HMVO should be totalled together for Step 2.  The calculated value from Step 2 represents the final outcome for overtime owed to a employee according to the MVOHWR.  
 
 **Important Note:** Weekly hours do **not** include hours worked on a designated holiday however it is important to identify that there was a holiday in the period by setting the "weekly_work_schedule__total_holiday_days_in_period" variable.   
-
- 
  
 ### Example
-The following example shows a sample request for a CMVO.  
+The following example shows a sample request for a CMVO. - Code indentation is preserved in edit mode for this page.
+ 
 `
 {
     “persons”:  --> This the root of the OpenFisca JSON structure and is mandatory for all OpenFisca requests
@@ -166,7 +185,8 @@ The following example shows a sample request for a CMVO.
 }
 `
 
-<b>Part 2</b> - Calculate Period OT 
+<b>Part 2</b> - Calculate Period OT - Code indentation is preserved in edit mode for this page.
+
 `
 {
     “persons”:  --> This the root of the OpenFisca JSON structure and is mandatory for all OpenFisca requests 
