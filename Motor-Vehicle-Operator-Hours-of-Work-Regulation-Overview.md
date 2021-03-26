@@ -70,7 +70,7 @@ For more details on Postman, [visit their official site](https://www.postman.com
 3. In the event that there is a tie for the number of hours worked for a given time period, The standard hours worked for that period will be determined in the follow Hierarchy; Canada Labour code > City Motor vehicle Operator > Highway Motor Vehicle Operator
 
 # How to use the Library 
-The following are sample requests and do not represent the full capabilities of the MVOHWR API.  All variables with the library are documented to provide information on their usage.  Explore the MVOHWR variable library [here](https://openfiscacanada-dts-csps-main.dev.dts-stn.com/spec).
+The following are sample requests and do not represent the full capabilities of the MVOHWR API.  All variables with the library are documented to provide information on their usage.  Explore the MVOHWR variable library through the OpenAPI specification [located here](https://openfiscacanada-dts-csps-main.dev.dts-stn.com/spec).
 
 ## Examples
 
