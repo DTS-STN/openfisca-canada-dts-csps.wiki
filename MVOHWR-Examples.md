@@ -1,7 +1,10 @@
 # Sample Requests
+
+_**All examples in this documented can be found in the postman files within the code base.**_
+
 All variables within the OpenFisca library are case sensitive (lower case only) and defined with default values so only variables where the default value is to be modified are required, although all variables (except where a calculation is required) can be set if so desired.
 
-<b>Note:</b> All of the OT calculations for the MVOHWR are 2 step processes and require summed fields to be added to the second request.  Details explained below.  
+**Note:** All of the OT calculations for the MVOHWR are 2 step processes and require summed fields to be added to the second request.  Details explained below.  
 
 ## Covered by the MVOHWR
 ### Summary
@@ -40,10 +43,12 @@ The following example shows all variables related to driver classification.  Cod
     }
 `
 
-## Calculate OT - Single employment situation
+## Calculate OT - Single employment case
 ### Summary
-This example represents a City motor vehicle operator schedule and shows how to use the library to calculate the daily over time owed, this does <b>not</b> represent the final outcome of the Overtime Owed to a client according to the MVOHWR.  Each day represented in the weekly schedule need to be summer and provide into the step 2 of the calculation.   
-  
+This example represents a City motor vehicle operator schedule and shows the 2 step process to calculate the overtime owed to the employee.  Step 1 of the process is to calculate the daily overtime owed to the employee. The total daily overtime must be summed for each day in the period to be provided into Step 2 of the calculation.  Step 2 calculates the total weekly overtime owed and represent the final outcome of the overtime owed to a client according to the MVOHWR.  
+
+The mixed employment case (i.e. Client that has hours worked in more than one driver classification for the period being calculated) follows the exact same process as the single employment case.  
+ 
 ### Example
 The following example shows a sample request for a CMVO.  
 
@@ -53,7 +58,10 @@ Possible work schedule variables are
 - “daily_work_schedule__total_hours_bus_operator” --> All daily worked hours for which the driver was a Bus Operator 
 - “daily_work_schedule__total_hours_other”  --> All daily worked hours for which the Employee of the federally regulated enterprise where engaged in work other than a Motor Vehicle Operator i.e. Warehouse worker, Office staff, etc. 
 
+**Important Note:** Weekly hours do **not** include hours worked on a designated holiday however it is important to identify that there was a holiday in the period by setting the "weekly_work_schedule__total_holiday_days_in_period" variable.   
+
 <b>Part 1</b> - Calculate daily OT
+`
 {
     “persons”: --> This the root of the OpenFisca JSON structure and is mandatory for all OpenFisca requests
     {
@@ -91,8 +99,9 @@ Possible work schedule variables are
         }
     }
 }
-
+`
 <b>Part 2</b> - Calculate weekly OT 
+`
 {
     “persons”:  --> This the root of the OpenFisca JSON structure and is mandatory for all OpenFisca requests
     {
@@ -104,10 +113,71 @@ Possible work schedule variables are
         }
     }
 }
-
-
-## Calculate OT - Mixed Employment - Non averaging
-
-
+`
 
 ## Calculate OT - Mixed Employment - Averaging Scheme
+### Summary
+This example represents a mixed employment schedule with an averaging scheme over 1 month.  This is a 2 step process to calculate the overtime owed for the period.  Step 1 is to calculate the Overtime for all weeks, only weeks where the majority of the hours worked were Other or Bus are impacted by the averaging scheme, the number of weeks and total of all the other and bus weekly are required for step 2 of the averaging calculation.  All weeks remaining weeks for CMVO and HMVO should be totalled together for Step 2.  The calculated value from Step 2 represents the final outcome for overtime owed to a employee according to the MVOHWR.  
+
+**Important Note:** Weekly hours do **not** include hours worked on a designated holiday however it is important to identify that there was a holiday in the period by setting the "weekly_work_schedule__total_holiday_days_in_period" variable.   
+
+ 
+ 
+### Example
+The following example shows a sample request for a CMVO.  
+`
+{
+    “persons”:  --> This the root of the OpenFisca JSON structure and is mandatory for all OpenFisca requests
+    {  
+        “week_1": ---> This Tag can be named anything but represents the weekly work schedule for one individual. 
+        { 
+            --  Enter all non-holiday hours worked for the week
+            “weekly_work_schedule__total_hours_highway_operator”: {“2020-09-25": 33},
+            “weekly_work_schedule__total_hours_other”: {“2020-09-25": 19},
+            -- This variable calculates the overtime for the week.
+            “calculate_overtime__overtime_worked_hours”: {“2020-09-25": null},
+            -- This variable determines which category of work for which this overtime is owed.
+            “work_category_majority_type”: {“2020-09-25": null}
+        },
+        “week_2”: 
+        {
+            “weekly_work_schedule__total_hours_highway_operator”: {“2020-09-25”: 39},
+            “weekly_work_schedule__total_hours_other”: {“2020-09-25”: 22},
+            “calculate_overtime__overtime_worked_hours”: {“2020-09-25”: null},
+            “work_category_majority_type”: {“2020-09-25”: null}
+        },
+        “week_3": 
+        {
+            “weekly_work_schedule__total_hours_city_operator”: {“2020-09-25": 31},
+            “weekly_work_schedule__total_hours_highway_operator”: {“2020-09-25": 7},
+            “weekly_work_schedule__total_hours_other”: {“2020-09-25": 23},
+            “calculate_overtime__overtime_worked_hours”: {“2020-09-25": null},
+            “work_category_majority_type”: {“2020-09-25": null}
+        },
+        “week_4”: 
+        {
+            “weekly_work_schedule__total_hours_city_operator”: {“2020-09-25”: 22},
+            “weekly_work_schedule__total_hours_highway_operator”: {“2020-09-25”: 27},
+            “weekly_work_schedule__total_hours_other”: {“2020-09-25”: 28},
+            “calculate_overtime__overtime_worked_hours”: {“2020-09-25”: null},
+            “work_category_majority_type”: {“2020-09-25”: null}
+        }
+    }
+}
+`
+
+<b>Part 2</b> - Calculate Period OT 
+`
+{
+    “persons”:  --> This the root of the OpenFisca JSON structure and is mandatory for all OpenFisca requests 
+    {   
+        “Calculate Averaging OT”:  --> This Tag can be named anything but represents the weekly work schedule for one individual
+        {
+            “calculate_overtime__total_overtime_clc_hours”: {“2020-09-25": 92},  --> Enter the sum of all other and bus overtime hours owed from Step 1  
+            “calculate_overtime__number_of_averaging_scheduled_clc_weeks”: {“2020-09-25": 5},  --> Enter the total number of weeks for other or bus from Step 1 
+            “calculate_overtime__total_overtime_cmvo_and_hmvo_hours”: {“2020-09-25": 159},  --> Enter the sum of all HMVO and CMVO overtime hours owed from Step 1
+            “calculate_overtime__total_averaging_scheme”: {  “2020-09-25": null} --> This field calculates the total overtime owed for the averaging scheme.
+        }
+    }
+}
+`
