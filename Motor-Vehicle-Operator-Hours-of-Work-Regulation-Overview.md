@@ -5,7 +5,7 @@ The goal of this project was to bring together a multiple disciplinary team for 
 The MVOHWR defines specific regulations for compensation required for extra work for any employee who's employer is federally regulated and engaged in the transport of goods, passengers and/or mail by motor vehicle.  
 
 ## What this project is not
-This application follows a modular approach to system design and as such this library is not an end user centric system.  This library is a component of an application that provides a JSON based Rest API of the MVOHWR that can be leveraged by various systems to provide consistent results related to the calculation of Overtime for any employer's regulated by MVOHWR.  
+This application follows a modular approach to system design and as such this library is not an end user centric system.  This library is a component of an application that provides a JSON based Rest API of the MVOHWR that can be leveraged by various systems to provide consistent results related to the calculation of overtime for any employee's regulated by MVOHWR.  
 
 This library provides a specific implementation of the rules as they relate to the MVOHWR.  This system does not persist any information.
 
@@ -25,12 +25,12 @@ For details on the Better Rules approach see [The Practical Better Rules Worksho
 
 ## Participants involved
 This engagement included participants from: 
-* 	ESDC Labour program - Policy and Legal experts
-*	Department of Justice - Legal experts
-*	Canada School of Public Service - Facilitation and Process documentation
-*	ESDC - Digital and Client Data Team
-*       ESDC - DTS Development Team - Legislation as Code developers
-*       ESDC - Code for Canada (Team Babel) - (Product Manager, Designer and Developer) 
+* ESDC Labour program - Policy and Legal experts
+* Department of Justice - Legal experts
+* Canada School of Public Service - Facilitation and Process documentation
+* ESDC - Digital and Client Data Team - Rules as Code Expert
+* ESDC - DTS Development Team - Legislation as Code developers
+* ESDC - Code for Canada (Team Babel) - (Product Manager, Designer and Developer) 
  
 # Motor Vehicle Operator Hours of Work regulation (MVOHWR)
    The MVOHWR is enabled under part III of the Canada Labour Code and defines specific regulations respecting hours of work standards for employees engaged in the transport of goods, passengers and/or mail by motor vehicle for any federally regulated employers.
