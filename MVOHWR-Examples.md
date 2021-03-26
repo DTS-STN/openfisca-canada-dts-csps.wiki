@@ -10,7 +10,8 @@ All variables within the OpenFisca library are case sensitive (lower case only) 
 ### Summary
 The Employer's or Employee's wanting to know whether or not these regulations apply to their situation.  If there are doubts about whether or not your situation is covered under the MVOHWR, the Covered by MVOHWR can help clarify based on the rules defined in the MVOHWR.
 
-### example
+### Example
+The following example shows all variables related to determining is the employee is covered by the MVOHWR.  Code indentation is preserved in edit mode for this page.
 
 `
 {
