@@ -68,7 +68,7 @@ The following are sample requests and do not represent the full capabilities of 
 Note: The OpenAPI specification is not end user friendly and is intended for developers.  For T 
 
 # Testing
- - Unit testing - THE MVOHWR code base includes unit testing for all of the variables within the library.  See the project make file for details on running the test suite.
+ - Unit testing - THE MVOHWR code base includes unit testing for all of the variables within the library.  See the project Makefile for details on running the test suite.
  - Postman Tests - Included in the code base is a suite of integration tests developed in Postman that can be used as a reference for how to interact with the MVOHWR Rules implementation.  The Postman test provides an extensive suite of examples.
 
 For more details on Postman, [visit their official site](https://www.postman.com/)   
