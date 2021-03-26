@@ -41,7 +41,7 @@ For details of the regulations or related Legislation:
 * [Commercial Vehicle Drivers Hours of Service Regulations](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2005-313/)
 
 # Technical Details
-   The MVOHWR rules have been implementation using Python and the Open Fisca Framework, developed by the Government of France.
+   The MVOHWR rules have been implementation using Python and the OpenFisca Framework, developed by the Government of France.
    
 This library is currently being hosted by ESDC : [Click here to access the API](https://openfiscacanada-dts-csps-main.dev.dts-stn.com) 
 
@@ -49,7 +49,7 @@ This library is currently being hosted by ESDC : [Click here to access the API](
 
 OpenFisca is an open source platform to write rules as code.  OpenFisca enables policy maker's to describe a specific piece of legislation and provides a rest API interface to represent the rules described in the legislation.  This allows users to simulate situations as input (i.e Motor Vehicle Operator work schedules), ask for a calculation as output (i.e. Total OT hours) to get your results.
 
-For more information check out the [Official Open Fisca Site](https://fr.openfisca.org/).
+For more information check out the [Official OpenFisca Site](https://fr.openfisca.org/).
 
 # Related projects
 
@@ -58,25 +58,27 @@ For more information check out the [Official Open Fisca Site](https://fr.openfis
 - GitHub Repos: [MVOHWR - Policy Difference Engine](https://github.com/DTS-STN/policy-dev-eng-dts-csps) 
 - To access the Policy difference Engine [click here](https://policy-diff-main.dev.dts-stn.com/)
    
-# Testing
- - Unit testing - THE MVOHWR code base includes unit testing for all of the variables within the library.  See the project make file for details on running the test suite.
- - Postman Tests - Included in the code base is a suite of integration tests developed in Postman that can be used as a reference for how to interact with the MVOHWR Rules implementation.
-
-For more details on Postman, [visit their official site](https://www.postman.com/)   
 
 # Things you should know to use the library
 1. The MVOHWR can be used to calculate OT for employees associated with a federally regulated enterprise engaged in the transport of goods, passengers and/or mail by motor vehicle.  
 2. Any hours worked on a designated Holiday are not regulated by the MVOHWR and therefore will not be included in the output of any calculation using the MVOHWR API.  
 3. In the event that there is a tie for the number of hours worked for a given time period, The standard hours worked for that period will be determined in the follow Hierarchy; Canada Labour code > City Motor vehicle Operator > Highway Motor Vehicle Operator
+4. Total Hours for weekly calculations should **not** include hours worked on a designated holiday.
 
 # How to use the Library 
-The following are sample requests and do not represent the full capabilities of the MVOHWR API.  All variables with the library are documented to provide information on their usage.  Explore the MVOHWR variable library through the OpenAPI specification [located here](https://openfiscacanada-dts-csps-main.dev.dts-stn.com/spec).
+The following are sample requests and do not represent the full capabilities of the MVOHWR API.  All variables with the library are documented to provide information on their usage and links to the referenced legislation.  Explore the MVOHWR variable library through the OpenAPI specification [located here](https://openfiscacanada-dts-csps-main.dev.dts-stn.com/spec). 
+
+Note: The OpenAPI specification is not end user friendly and is intended for developers.  For T 
+
+# Testing
+ - Unit testing - THE MVOHWR code base includes unit testing for all of the variables within the library.  See the project make file for details on running the test suite.
+ - Postman Tests - Included in the code base is a suite of integration tests developed in Postman that can be used as a reference for how to interact with the MVOHWR Rules implementation.  The Postman test provides an extensive suite of examples.
+
+For more details on Postman, [visit their official site](https://www.postman.com/)   
 
 ## Examples
 
  - Driver classification - 
-
-
 
  - Calculate OT - Non averaging 
     - Non mixed employment
