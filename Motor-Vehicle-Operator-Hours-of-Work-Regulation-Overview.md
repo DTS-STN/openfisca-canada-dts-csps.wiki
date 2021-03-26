@@ -2,7 +2,7 @@
 
 The goal of this project was to bring together a multiple disciplinary team, for a 3 week engagement, to develop a Legislation as Code solution for the Motor Vehicle Operator Hours of Work Regulations (MVOHWR) and build a Policy Difference Engine (PDE) that can be used to run comparisons of current regulations against proposed regulation changes that will provide concrete examples of the impact of these policy changes.
 
-# Motor Vehicle Operator Hours of Work regulations (MVOHWR)
+## Motor Vehicle Operator Hours of Work regulations (MVOHWR)
   The MVOHWR is enabled under part III of the Canada Labour Code and defines specific regulations for compensation required for extra work for any employee who's employer is federally regulated and engaged in the transport of goods, passengers and/or mail by motor vehicle.  
 
 For details of the regulations or related Legislation:
