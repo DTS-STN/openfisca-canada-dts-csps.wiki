@@ -16,7 +16,7 @@ This application follows a modular approach to system design and as such this AP
 This API provides a specific implementation of the rules as they relate to the MVOHWR.  This system does not persist any information.
 
 ## Rules as Code
-For more information of Rules as Code, check out the following links:
+For more information on Rules as Code, check out the following links:
 * [Rules as Code- Part 1](https://www.youtube.com/watch?v=uaFcM-jQxaM) - Offered by Canada School of Public Service
 * [Rules as Code- Part 2](https://www.youtube.com/watch?v=6qS31pHvwKE) - Offered by Canada School of Public Service
 * [Emerging Technology Guide: Rules as Code](https://www.digital.nsw.gov.au/digital-transformation/policy-lab/rules-code) - Offered by New South Wales Government
