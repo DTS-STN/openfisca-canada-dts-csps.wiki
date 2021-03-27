@@ -37,7 +37,7 @@ The Driver classification is a pre-step to determining the work hours for an emp
 ### Example
 The following example shows all variables related to driver classification.  Code indentation is preserved in edit mode for this page.
 
-`
+```
     {
         “persons”: --> This the root of the OpenFisca JSON structure and is mandatory for all OpenFisca requests
          {
@@ -59,7 +59,7 @@ The following example shows all variables related to driver classification.  Cod
              }
         }
     }
-`
+```
 
 ## Calculate OT - Single employment case
 ### Summary
@@ -80,7 +80,7 @@ Possible work schedule variables are
 
 <b>Part 1</b> - Calculate daily OT - Code indentation is preserved in edit mode for this page.
 
-`
+```
 {
     “persons”: --> This the root of the OpenFisca JSON structure and is mandatory for all OpenFisca requests
     {
@@ -118,11 +118,11 @@ Possible work schedule variables are
         }
     }
 }
-`
+```
 
 <b>Part 2</b> - Calculate weekly OT - Code indentation is preserved in edit mode for this page.
 
-`
+```
 {
     “persons”:  --> This the root of the OpenFisca JSON structure and is mandatory for all OpenFisca requests
     {
@@ -134,7 +134,7 @@ Possible work schedule variables are
         }
     }
 }
-`
+```
 
 ## Calculate OT - Mixed Employment - Averaging Scheme
 ### Summary
@@ -145,7 +145,7 @@ This example represents a mixed employment schedule with an averaging scheme ove
 ### Example
 The following example shows a sample request for a CMVO. - Code indentation is preserved in edit mode for this page.
  
-`
+```
 {
     “persons”:  --> This the root of the OpenFisca JSON structure and is mandatory for all OpenFisca requests
     {  
@@ -184,11 +184,11 @@ The following example shows a sample request for a CMVO. - Code indentation is p
         }
     }
 }
-`
+```
 
 <b>Part 2</b> - Calculate Period OT - Code indentation is preserved in edit mode for this page.
 
-`
+```
 {
     “persons”:  --> This the root of the OpenFisca JSON structure and is mandatory for all OpenFisca requests 
     {   
@@ -201,4 +201,4 @@ The following example shows a sample request for a CMVO. - Code indentation is p
         }
     }
 }
-`
+```
