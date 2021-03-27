@@ -40,7 +40,7 @@ This engagement included participants from:
 # Technical Details
 The MVOHWR rules have been implementation using Python and the OpenFisca Framework, developed by the Government of France.
    
-This library is currently being hosted by ESDC : [Click here to access the API](https://openfiscacanada-dts-csps-main.dev.dts-stn.com) 
+This API is currently being hosted by ESDC : [Click here to access the API](https://openfiscacanada-dts-csps-main.dev.dts-stn.com) 
 
 ## What is OpenFisca?
 
