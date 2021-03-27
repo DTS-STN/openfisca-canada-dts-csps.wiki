@@ -1,9 +1,9 @@
-# Overview of project
+# Overview of project - Prototype
 
-The goal of this project was to bring together a multiple disciplinary team, for a 3 week engagement, to develop a Legislation as Code solution for the Motor Vehicle Operator Hours of Work Regulations (MVOHWR) and build a Policy Difference Engine (PDE) that can be used to run comparisons of current regulations against proposed regulation changes that will provide concrete examples of the impact of these policy changes.
+The goal of this project was to bring together a multiple disciplinary team, for a 3 week engagement, to develop a Legislation as Code API for the Motor Vehicle Operator Hours of Work Regulations (MVOHWR) and build a Policy Difference Engine (PDE).  The PDE will provide an example of the potential for the MVOHWR API and allow policy makers to run calculations on sample client data and compare current regulations against proposed changes to provide concrete example of the impact of the policy change.
 
 ## Motor Vehicle Operator Hours of Work regulations (MVOHWR)
-  The MVOHWR is enabled under part III of the Canada Labour Code and defines specific regulations for compensation required for extra work for any employee who's employer is federally regulated and engaged in the transport of goods, passengers and/or mail by motor vehicle.  
+The MVOHWR is enabled under part III of the Canada Labour Code and defines specific regulations for compensation required for extra work for any employee who's employer is federally regulated and engaged in the transport of goods, passengers and/or mail by motor vehicle.  
 
 For details of the regulations or related Legislation:
 * [Motor Vehicle Operators Hours of Work Regulations](https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._990/index.html) 
@@ -11,9 +11,9 @@ For details of the regulations or related Legislation:
 * [Commercial Vehicle Drivers Hours of Service Regulations](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2005-313/)
 
 ## What this project is not
-This application follows a modular approach to system design and as such this library is not an end user centric system.  This library is a component of an application that provides a JSON based Rest API of the MVOHWR that can be leveraged by various systems to provide consistent results related to the calculation of overtime for any employee regulated by MVOHWR.  
+This application follows a modular approach to system design and as such this API is not an end user centric system.  This is a component of an application that provides a JSON based Rest API of the MVOHWR.  This API that can be leveraged by various systems to provide consistent results related to the calculation of overtime for any employee regulated by MVOHWR.  
 
-This library provides a specific implementation of the rules as they relate to the MVOHWR.  This system does not persist any information.
+This API provides a specific implementation of the rules as they relate to the MVOHWR.  This system does not persist any information.
 
 ## Rules as Code
 For more information of Rules as Code, check out the following links:
@@ -38,7 +38,7 @@ This engagement included participants from:
 * ESDC - Code for Canada (Team Babel) - (Product Manager, Designer and Developer) 
  
 # Technical Details
-   The MVOHWR rules have been implementation using Python and the OpenFisca Framework, developed by the Government of France.
+The MVOHWR rules have been implementation using Python and the OpenFisca Framework, developed by the Government of France.
    
 This library is currently being hosted by ESDC : [Click here to access the API](https://openfiscacanada-dts-csps-main.dev.dts-stn.com) 
 
@@ -64,8 +64,6 @@ For more information check out the [Official OpenFisca Site](https://fr.openfisc
 
 # How to use the Library 
 The following are sample requests and do not represent the full capabilities of the MVOHWR API.  All variables with the library are documented to provide information on their usage and links to the referenced legislation.  Explore the MVOHWR variable library through the OpenAPI specification [located here](https://openfiscacanada-dts-csps-main.dev.dts-stn.com/spec). 
-
-Note: The OpenAPI specification is not end user friendly and is intended for developers.  For T 
 
 # Testing
  - Unit testing - THE MVOHWR code base includes unit testing for all of the variables within the library.  See the project Makefile for details on running the test suite.
