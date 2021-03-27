@@ -1,5 +1,9 @@
+_**All examples in this documented can be found in the postman files within the code base.**_
 
-## Calculate OT - Single employment case
+All variables within the OpenFisca library are case sensitive (lower case only) and defined with default values so only variables where the default value is to be modified are required, although all variables (except where a calculation is required) can be set if so desired.
+
+**Note:** All of the OT calculations for the MVOHWR are 2 step processes and require summed fields to be added to the second request.  Details explained below. 
+
 ### Summary
 This example represents a City motor vehicle operator schedule and shows the 2 step process to calculate the overtime owed to the employee.  Step 1 of the process is to calculate the daily overtime owed to the employee. The total daily overtime must be summed for each day in the period to be provided into Step 2 of the calculation.  Step 2 calculates the total weekly overtime owed and represent the final outcome of the overtime owed to a client according to the MVOHWR.  
 
