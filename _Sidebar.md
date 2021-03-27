@@ -5,9 +5,9 @@
 
  [[Determine if employee is covered by the MVOHWR]]
 
- [[Determine Driver classification]]
+ [[Determine driver classification]]
 
- [[Calculate OT Single and mixed employment case]]
+ [[Calculate single and mixed employment overtime]]
 
- [[Calculate OT Mixed Employment Averaging Scheme]]	
+ [[Calculate mixed employment overtime with averaging scheme]]	
 
