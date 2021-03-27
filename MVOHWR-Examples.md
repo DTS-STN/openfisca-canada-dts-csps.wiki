@@ -13,7 +13,7 @@ The Employer's or Employee's wanting to know whether or not these regulations ap
 ### Example
 The following example shows all variables related to determining is the employee is covered by the MVOHWR.  Code indentation is preserved in edit mode for this page.
 
-`
+```
 {
     "persons":  --> This the root of the OpenFisca JSON structure and is mandatory for all OpenFisca requests
     {
@@ -29,7 +29,7 @@ The following example shows all variables related to determining is the employee
         }
     }
 }
-`
+```
 ## Driver classification 
 ### Summary
 The Driver classification is a pre-step to determining the work hours for an employee.  If there are doubts about which category of work the Work hours should be classified the driver classification can help to clarify based on the rules defined in the MVOHWR.
