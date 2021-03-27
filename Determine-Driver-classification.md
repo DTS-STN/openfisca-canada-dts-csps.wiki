@@ -1,4 +1,9 @@
 ## Driver classification 
+
+_**All examples can be found in the postman files within the code base.**_
+
+All variables within the OpenFisca library are case sensitive (lower case only) and defined with default values so only variables where the default value is to be modified are required, although all variables (except where a calculation is required) can be set if so desired. 
+
 ### Summary
 The Driver classification is a pre-step to determining the work hours for an employee.  If there are doubts about which category of work the Work hours should be classified the driver classification can help to clarify based on the rules defined in the MVOHWR.
 
