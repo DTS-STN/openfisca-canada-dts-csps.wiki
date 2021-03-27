@@ -1,5 +1,3 @@
-## Calculate OT - Mixed Employment - Averaging Scheme
-
 _**All examples in this documented can be found in the postman files within the code base.**_
 
 All variables within the OpenFisca library are case sensitive (lower case only) and defined with default values so only variables where the default value is to be modified are required, although all variables (except where a calculation is required) can be set if so desired.
