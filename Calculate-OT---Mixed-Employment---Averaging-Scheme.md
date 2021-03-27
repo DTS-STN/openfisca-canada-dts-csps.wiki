@@ -1,4 +1,11 @@
 ## Calculate OT - Mixed Employment - Averaging Scheme
+
+_**All examples in this documented can be found in the postman files within the code base.**_
+
+All variables within the OpenFisca library are case sensitive (lower case only) and defined with default values so only variables where the default value is to be modified are required, although all variables (except where a calculation is required) can be set if so desired.
+
+**Note:** All of the OT calculations for the MVOHWR are 2 step processes and require summed fields to be added to the second request.  Details explained below. 
+
 ### Summary
 This example represents a mixed employment schedule with an averaging scheme over 1 month.  This is a 2 step process to calculate the overtime owed for the period.  Step 1 is to calculate the Overtime for all weeks, only weeks where the majority of the hours worked were Other or Bus are impacted by the averaging scheme, the number of weeks and total of all the other and bus weekly are required for step 2 of the averaging calculation.  All weeks remaining weeks for CMVO and HMVO should be totalled together for Step 2.  The calculated value from Step 2 represents the final outcome for overtime owed to a employee according to the MVOHWR.  
 
