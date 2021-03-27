@@ -1,7 +1,7 @@
 # Overview
-## [Motor Vehicle Hours of Work Regulations](Home)	 
+ [Motor Vehicle Hours of Work Regulations](Home)	 
 
-# Examples - Sample requests
+# Examples
 
  [[Determine if employee is covered by the MVOHWR]]
 
