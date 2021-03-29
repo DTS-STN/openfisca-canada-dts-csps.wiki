@@ -57,7 +57,7 @@ For more information check out the [Official OpenFisca Site](https://fr.openfisc
    
 
 # Things you should know when using the library
-1. The MVOHWR can be used to calculate over time for employees associated with a federally regulated enterprise engaged in the transport of goods, passengers and/or mail by motor vehicle.  
+1. The MVOHWR can be used to calculate overtime for employees associated with a federally regulated enterprise engaged in the transport of goods, passengers and/or mail by motor vehicle.  
 2. Any hours worked on a designated Holiday are not regulated by the MVOHWR and therefore will not be included in the output of any calculation using the MVOHWR API.  
 3. In the event that there is a tie for the number of hours worked for a given time period, The standard hours worked for that period will be determined in the follow Hierarchy; Canada Labour code > City Motor vehicle Operator > Highway Motor Vehicle Operator
 4. Total Hours for weekly calculations should **not** include hours worked on a designated holiday.
