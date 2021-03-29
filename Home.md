@@ -63,7 +63,7 @@ For more information check out the [Official OpenFisca Site](https://fr.openfisc
 4. Total Hours for weekly calculations should **not** include hours worked on a designated holiday.
 
 # How to use the Library 
-The following are sample requests and do not represent the full capabilities of the MVOHWR API.  All variables with the library are documented to provide information on their usage and links to the referenced legislation.  Explore the MVOHWR variable library through the OpenAPI specification [located here](https://openfiscacanada-dts-csps-main.dev.dts-stn.com/spec). 
+The sample requests provided do not represent the full capabilities of the MVOHWR API.  All variables with the library are documented to provide information on their usage and links to the referenced legislation.  Explore the MVOHWR variables library through the OpenAPI specification [located here](https://openfiscacanada-dts-csps-main.dev.dts-stn.com/spec). 
 
 # Testing
  - Unit testing - THE MVOHWR code base includes unit testing for all of the variables within the library.  See the project Makefile for details on running the test suite.
